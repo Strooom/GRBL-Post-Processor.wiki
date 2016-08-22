@@ -6,11 +6,11 @@ The built-in 'GRBL Generic' post-processor that comes with Autodesk Fusion360 ha
 
 ## Assumptions : 
 1. Functional restrictions of GRBL  - currently version V0.9j
- 1.1 only 3 axis - so don't bother with 5-axis functions
- 1.2 no automatic tool change - no need to send tool-change commands
- 1.3 no radius compensation
- 1.4 see: https://camforum.autodesk.com/index.php?topic=7571
- 1.5 https://github.com/vlachoudis/bCNC/issues/88#issuecomment-129568125
+ * 1.1 only 3 axis - so don't bother with 5-axis functions
+ * 1.2 no automatic tool change - no need to send tool-change commands
+ * 1.3 no radius compensation
+ * 1.4 see: https://camforum.autodesk.com/index.php?topic=7571
+ * 1.5 https://github.com/vlachoudis/bCNC/issues/88#issuecomment-129568125
 2. Based upon my specific machine configuration
  2.1 set machine to mm, inches are not supported
  2.2 spindle only clockwise (M3)
