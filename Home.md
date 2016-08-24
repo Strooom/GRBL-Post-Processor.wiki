@@ -18,6 +18,7 @@ The built-in 'GRBL Generic' post-processor that comes with Autodesk Fusion360 ha
  * 2.2 always send comments. They will be ignored by GRBL, only appear at file/section begin and make the GCODE more readible
  * 2.3 don't use linenumbers : GRBL doesn't use them, and when editing each editor has them anyway, so why have them in the GCODE...
  * 2.4 don't remove spaces... UGCS can do this for you before sending it to GRBL
+ * 2.5 don't use G28 to return to home. Use G53
 
 
 
