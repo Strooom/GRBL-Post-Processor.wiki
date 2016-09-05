@@ -20,10 +20,11 @@ The reason to move to -10, -10, -3 is that going to 0, 0, 0 will possible trigge
 
 This will result in the following G-Code at the end of all operations : 
 
-`G53 Z-3`
-`M5
-G4 P0.8
-G53 X-10 Y-10`
+* G53 G0 Z-3 (Move spindle up to top of machine - 3mm)
+* M5 (Stop spindle)
+* G4 P0.8 (Wait 0.8 sec for spindle to come to a stop)
+* G53 G0 X-10 Y-10 (Move machine to X-10 Y-10 position, machine coordinates)
+
 
 
 
