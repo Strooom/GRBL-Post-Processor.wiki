@@ -1,3 +1,9 @@
+# How to install a Custom Post Processor in Autodesk Fusion360 ?
+
+Download the .cps file, then move it to a proper location on your machine. It does not have to be in a certain folder, from the Fusion Post DialogBox you can refer to its location. Fusion will then remember this setting.
+
+![Adding Custom Post Processor](https://github.com/Strooom/GRBL-Post-Processor/blob/master/images/AddingCustom%20PostProcessor.PNG)
+
 # No Toolchanges
 For the time being, the GRBL-controller and the CNC-machines using it (Openbuilds, Inventables, Shapeoko, X-Carve) don't support automatic toolchange. So it makes no sense to post toolchange-code. On the other hand it makes sense to check that you've not accidentally posted multiple operations in 1 file, needing _different_ tools.
 
@@ -15,11 +21,4 @@ The reason to move to -10, -10, -3 is that going to 0, 0, 0 will possible trigge
 
 
 
-
-# How to install a Custom Post Processor in Autodesk Fusion360 ?
-
-simply put the .cps file in the right folder.
-On my machine this is
-
-`C:\Users\<your username goes here>\AppData\Local\Autodesk\webdeploy\production\13fa4f7ba18b18f6fd68cb6ab44ba992e0a1b19e\Applications\CAM360\Data\Posts`
 
