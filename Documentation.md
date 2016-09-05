@@ -24,6 +24,7 @@ This will result in the following G-Code at the end of all operations :
 * M5 (Stop spindle)
 * G4 P0.8 (Wait 0.8 sec for spindle to come to a stop)
 * G53 G0 X-10 Y-10 (Move machine to X-10 Y-10 position, machine coordinates)
+Note : due to so-called 'Modal' way of handling G-Code, Fusion will not write G-Code for modes which are already in effect. For this reason it may seem that G0 is missing. This is because G0 is already in effect, and does not need to be repeated.
 
 
 
