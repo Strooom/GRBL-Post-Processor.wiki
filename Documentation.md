@@ -7,7 +7,9 @@ When the job is finished, you need the machine to move away from your workpiece 
 * shut down spindle (+ short wait for spindle to actually stop)
 * rapid back to machine X-10 Y-10
 
-The reason to move to -10, -10, -3 is that going to 0, 0, 0 will possible trigger the limit switches.
+The reason to move to -10, -10, -3 is that going to 0, 0, 0 will possible trigger the limit switches. These safe X,Y,Z-positions can be set in the Parameters-box when posting.
+
+
 
 
 
