@@ -18,6 +18,13 @@ The reason to move to -10, -10, -3 is that going to 0, 0, 0 will possible trigge
 
 ![Setting Safe Location](https://github.com/Strooom/GRBL-Post-Processor/blob/master/images/SettingHomeLocation.PNG)
 
+This will result in the following G-Code at the end of all operations : 
+
+`G53 Z-3
+M5
+G4 P0.8
+G53 X-10 Y-10`
+
 
 
 
