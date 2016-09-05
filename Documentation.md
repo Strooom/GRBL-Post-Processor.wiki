@@ -1,6 +1,7 @@
 # How to install a Custom Post Processor in Autodesk Fusion360 ?
 
 Download the .cps file, then move it to a proper location on your machine. It does not have to be in a certain folder, from the Fusion Post DialogBox you can refer to its location. Fusion will then remember this setting.
+After setting the path, Fusion will list all PostProcessors from that folder and then you can choose the one you want to use. You could store several variants in the same folder, and select the one you need for a specific job, eg if you have different machines with different capabilities
 
 ![Adding Custom Post Processor](https://github.com/Strooom/GRBL-Post-Processor/blob/master/images/AddingCustom%20PostProcessor.PNG)
 
