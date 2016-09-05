@@ -9,6 +9,8 @@ When the job is finished, you need the machine to move away from your workpiece 
 
 The reason to move to -10, -10, -3 is that going to 0, 0, 0 will possible trigger the limit switches. These safe X,Y,Z-positions can be set in the Parameters-box when posting.
 
+![Setting Safe Location](https://github.com/Strooom/GRBL-Post-Processor/blob/master/images/SettingHomeLocation.PNG)
+
 
 
 
