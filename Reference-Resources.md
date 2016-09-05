@@ -4,4 +4,4 @@
 
 Testing a Post-Processor : in your CAD/CAM Application, go to "Samples / Libraries" | "Post Processor Banchmarks". Open this file and post all operations and check for errors.
 
-[http://manufacturinglounge.com/hsm-post-processor-benchmark-files-part-1/](Blogpost about benchmark-test for post processors)
+[Blogpost about benchmark-test for post processors](http://manufacturinglounge.com/hsm-post-processor-benchmark-files-part-1/)
