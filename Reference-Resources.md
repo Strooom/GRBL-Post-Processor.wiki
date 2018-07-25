@@ -9,3 +9,11 @@ Testing a Post-Processor : in your CAD/CAM Application, go to "Samples / Librari
 [Blogpost about benchmark-test for post processors](http://manufacturinglounge.com/hsm-post-processor-benchmark-files-part-1/)
 
 [Youtube Walktrough of Custom Post Processor concepts](https://youtu.be/dutGuwoJ9qY)
+
+Video training from Autodesk HSM
+
+https://www.youtube.com/watch?v=a2iJ9uG38eY
+
+https://www.youtube.com/watch?v=CQrq_BkWy9k
+
+https://www.youtube.com/watch?v=KHdTRNGMpO0
