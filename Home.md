@@ -9,9 +9,8 @@ The built-in 'GRBL Generic' post-processor that comes with Autodesk Fusion360 ha
  * 1.1 only 3 axis - so don't bother with 5-axis functions - When these functions are called, an alert is raised
  * 1.2 no automatic tool change - no need to send tool-change commands - Post-Processor should warn if multiple tools are used in 1 NC file
  * 1.3 radius compensation is not supported, so raise an alert when used
- * 1.4 GRBL is configured for either Metric (mm) or Imperial (Inches). So the post-processor should check if the wrong units are used and raise an alert.
- * 1.5 see: https://camforum.autodesk.com/index.php?topic=7571  / https://github.com/vlachoudis/bCNC/issues/88#issuecomment-129568125 . This issue needs further investigation - could be solved with more digits..
- * 1.6 GRBL does not support 'Canned Cycles'.
+ * 1.4 see: https://camforum.autodesk.com/index.php?topic=7571  / https://github.com/vlachoudis/bCNC/issues/88#issuecomment-129568125 . This issue needs further investigation - could be solved with more digits..
+ * 1.5 GRBL does not support 'Canned Cycles'.
 
 
 2. Based upon making things simpler and thus more solid
