@@ -17,3 +17,7 @@ https://www.youtube.com/watch?v=a2iJ9uG38eY
 https://www.youtube.com/watch?v=CQrq_BkWy9k
 
 https://www.youtube.com/watch?v=KHdTRNGMpO0
+
+Beginners Guide to Fusion Post Processors
+
+https://www.youtube.com/watch?v=5EodQIY25tU
